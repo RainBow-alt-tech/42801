@@ -1,0 +1,22 @@
+{
+  "name": "flownest",
+  "version": "1.0.0",
+  "description": "FlowNest - 项目与任务管理系统",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run start:dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd client && npm run build",
+    "build": "npm run build:server && npm run build:client",
+    "test:server": "cd server && npm run test",
+    "test:client": "cd client && npm run test"
+  },
+  "keywords": ["vue3", "nestjs", "postgresql", "redis", "task-management"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
